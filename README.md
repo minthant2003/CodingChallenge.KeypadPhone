@@ -13,16 +13,16 @@ string desiredLetter = KeypadConstant.Dataset[key][counter];
 
 First of all, I imagined the data format to store Keypad Phone letters like so:
 ```json
-{ 
-  1: { 
-    1: "A",
-    2: "B",
-    3: "C"
+{
+  "1": {
+    "1": "A",
+    "2": "B",
+    "3": "C"
   },
-  2: {
-    1: "D",
-    2: "E",
-    3: "F"
+  "2": {
+    "1": "D",
+    "2": "E",
+    "3": "F"
   }
 }
 ```
