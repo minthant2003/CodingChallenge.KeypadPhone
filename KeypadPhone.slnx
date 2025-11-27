@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="KeypadPhone.UnitTests/KeypadPhone.UnitTests.csproj" Id="2e42df41-50a3-4d00-aeee-087885d83450" />
+  <Project Path="KeypadPhone/KeypadPhone.csproj" Id="0f30b338-db77-419f-b894-4e725f9220c5" />
+</Solution>
